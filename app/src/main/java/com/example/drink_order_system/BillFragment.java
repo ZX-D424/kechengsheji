@@ -33,7 +33,7 @@ public class BillFragment extends Fragment {
     private RecyclerView order_listView;
     private View view;
     private LinearLayoutManager llM;
-//1111111
+
     private LayoutInflater layoutInflater;
     public BillFragment() {
         // Required empty public constructor
